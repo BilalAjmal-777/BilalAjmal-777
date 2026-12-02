@@ -1,15 +1,17 @@
-# Hi, I'm Bilal Ajmal
+# Hi, I'm Bilal Ajmal 👋
 
-Data Scientist | MS Data Science, UET Taxila | Machine Learning, NLP & Generative AI
+I'm a Data Scientist and MS Data Science graduate from UET Taxila, working on machine learning, NLP and generative AI. My work focuses on practical AI: text classification, computer vision, and multi-agent systems.
 
-I work on practical AI and data problems, from text classification and computer vision to dashboards and multi-agent systems. I am currently building my data portfolio and applying for fully funded PhD positions in Computer Science, AI and Data Science.
+Currently building my data portfolio and applying for fully funded PhD positions in Computer Science, AI and Data Science.
 
-## What I do
+## Tech stack
 
-- Machine Learning & Deep Learning: text classification, computer vision
-- NLP & Generative AI: RoBERTa, LLMs, RAG, multi-agent systems (LangGraph)
-- Data Analytics & BI: SQL, Excel, Power BI, dashboards and reporting
-- Python, SQL, Git
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0-red?logo=pytorch)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-Transformers-yellow)
+![SQL](https://img.shields.io/badge/SQL-Analytics-blue)
+![Power BI](https://img.shields.io/badge/Power_BI-Dashboards-yellow)
+![Excel](https://img.shields.io/badge/Excel-Advanced-green)
 
 ## Featured projects
 
